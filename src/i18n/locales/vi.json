@@ -1,0 +1,201 @@
+{
+  "nav": {
+    "pricing": "Bảng giá",
+    "servers": "Máy chủ",
+    "download": "Tải xuống",
+    "contact": "Liên hệ",
+    "faq": "Câu hỏi thường gặp"
+  },
+  "hero": {
+    "title1": "Từ bất cứ đâu trên thế giới",
+    "title2": "K-Content không giới hạn",
+    "subtitle": "Xem Netflix Hàn Quốc, Wavve, Tving, Coupang Play mượt mà từ nước ngoài",
+    "feature1": "Kết nối trực tiếp máy chủ Seoul - Siêu nhanh 850Mbps",
+    "feature2": "Vận hành bởi chuyên gia an ninh mạng, bảo mật cấp ngân hàng",
+    "feature3": "Kết nối một chạm - Bắt đầu ngay không cần cài đặt phức tạp",
+    "supportedServices": "Dịch vụ hỗ trợ",
+    "netflixKorea": "Netflix Hàn Quốc",
+    "wavve": "Wavve",
+    "tving": "Tving",
+    "coupang": "Coupang Play",
+    "specialOffer": "Ưu đãi đặc biệt",
+    "promoText": "Giảm 38% + Tặng 3 tháng",
+    "startNow": "Bắt đầu ngay",
+    "freeTrial": "Dùng thử miễn phí 7 ngày",
+    "guarantee": "✨ Bao gồm dùng thử miễn phí 7 ngày"
+  },
+  "features": {
+    "title": "Hàn Quốc trong tầm tay",
+    "subtitle": "Xem K-Drama và K-Entertainment ở bất cứ đâu",
+    "streaming": {
+      "title": "Streaming K-Content",
+      "desc": "Netflix Hàn Quốc, Wavve, Tving, Coupang Play không giới hạn"
+    },
+    "speed": {
+      "title": "Siêu nhanh 850Mbps",
+      "desc": "Stream HD không giật lag với giao thức WireGuard"
+    },
+    "seoul": {
+      "title": "Máy chủ Seoul trực tiếp",
+      "desc": "Truy cập mọi dịch vụ Hàn Quốc với IP Hàn Quốc"
+    },
+    "security": {
+      "title": "Bảo mật cấp doanh nghiệp",
+      "desc": "Bảo mật cấp ngân hàng, vận hành bởi chuyên gia"
+    },
+    "noLogs": {
+      "title": "Chính sách No-Log",
+      "desc": "Chúng tôi không lưu trữ hoặc theo dõi hoạt động của bạn"
+    },
+    "oneTouch": {
+      "title": "Kết nối một chạm",
+      "desc": "Kết nối ngay lập tức chỉ với một lần chạm"
+    },
+    "devices": {
+      "title": "5 thiết bị cùng lúc",
+      "desc": "Sử dụng trên nhiều thiết bị bao gồm điện thoại và máy tính bảng"
+    },
+    "global": {
+      "title": "5 máy chủ toàn cầu",
+      "desc": "Máy chủ tối ưu tại Seoul, Tokyo, Singapore, LA, London"
+    }
+  },
+  "whyAirPass": {
+    "title": "Tại sao chọn AirPass VPN?",
+    "subtitle": "Cách nhanh và an toàn nhất để truy cập K-Content<br />dành cho fan K-Drama và K-Pop tại Việt Nam",
+    "kcontent": {
+      "title": "Xem K-Content từ Việt Nam",
+      "desc": "Kết nối máy chủ Seoul từ Việt Nam và xem Netflix Hàn Quốc, Wavve, Tving, Coupang Play như đang ở Hàn Quốc. Không bỏ lỡ phim Hàn mới nhất."
+    },
+    "security": {
+      "title": "Vận hành bởi chuyên gia an ninh mạng",
+      "desc": "AirPass VPN được vận hành trực tiếp bởi công ty an ninh mạng thực hiện kiểm tra bảo mật cấp ngân hàng định kỳ. Yên tâm sử dụng với bảo mật cấp doanh nghiệp."
+    },
+    "speed": {
+      "title": "Streaming không giật lag",
+      "desc": "Chúng tôi vận hành máy chủ tối ưu tại Seoul, Tokyo, Singapore, LA và London. Xem video HD mượt mà với WireGuard tốc độ lên đến 850Mbps."
+    }
+  },
+  "security": {
+    "title": "Bảo mật cấp doanh nghiệp",
+    "subtitle": "VPN được vận hành trực tiếp bởi chuyên gia an ninh mạng",
+    "noLog": {
+      "title": "Chính sách No-Log",
+      "desc": "Chúng tôi không lưu trữ hoặc theo dõi lịch sử duyệt web, lưu lượng hoặc địa chỉ IP của bạn"
+    },
+    "encryption": {
+      "title": "Mã hóa WireGuard",
+      "desc": "Tất cả dữ liệu của bạn được bảo vệ bằng mã hóa ChaCha20 và giao thức bảo mật tiên tiến"
+    },
+    "audit": {
+      "title": "Kiểm tra bảo mật cấp ngân hàng",
+      "desc": "Vận hành bởi chuyên gia an ninh mạng với kiểm tra bảo mật định kỳ để đảm bảo an toàn"
+    }
+  },
+  "servers": {
+    "title": "5 địa điểm máy chủ tối ưu",
+    "subtitle": "Máy chủ Seoul cho nội dung Hàn Quốc, máy chủ toàn cầu cho nội dung thế giới",
+    "recommended": "Đề xuất",
+    "seoul": {
+      "name": "Seoul",
+      "country": "Hàn Quốc",
+      "desc": "Streaming K-Content"
+    },
+    "tokyo": {
+      "name": "Tokyo",
+      "country": "Nhật Bản",
+      "desc": "Tối ưu cho châu Á"
+    },
+    "singapore": {
+      "name": "Singapore",
+      "country": "Singapore",
+      "desc": "Tối ưu cho Đông Nam Á"
+    },
+    "la": {
+      "name": "LA",
+      "country": "Hoa Kỳ",
+      "desc": "Tối ưu cho Bắc Mỹ"
+    },
+    "london": {
+      "name": "London",
+      "country": "Vương quốc Anh",
+      "desc": "Tối ưu cho châu Âu"
+    }
+  },
+  "pricing": {
+    "title": "Bảng giá",
+    "subtitle": "Cách tiết kiệm nhất để xem K-Content từ nước ngoài",
+    "monthly": {
+      "name": "1 Tháng",
+      "price": "₫149.000",
+      "period": "/tháng",
+      "button": "Bắt đầu gói tháng",
+      "billing": "Thanh toán hàng tháng"
+    },
+    "sixMonths": {
+      "name": "6 Tháng",
+      "price": "₫109.000",
+      "period": "/tháng",
+      "badge": "Giảm 25%",
+      "extra": "🎁 +1 tháng miễn phí (tổng 7 tháng)",
+      "originalPrice": "₫894.000",
+      "totalPrice": "₫654.000",
+      "savings": "Tiết kiệm ₫240.000",
+      "button": "Bắt đầu gói 6 tháng",
+      "billing": "Thanh toán mỗi 6 tháng",
+      "perMonth": "₫93.000/tháng"
+    },
+    "yearly": {
+      "name": "1 Năm",
+      "price": "₫89.000",
+      "period": "/tháng",
+      "badge": "🏆 Tốt nhất",
+      "extra": "🎉 +3 tháng miễn phí (tổng 15 tháng)",
+      "originalPrice": "₫1.788.000",
+      "totalPrice": "₫1.068.000",
+      "savings": "Tiết kiệm ₫720.000",
+      "button": "Bắt đầu gói năm",
+      "billing": "Thanh toán hàng năm",
+      "perDay": "Chỉ ₫2.400/ngày!"
+    },
+    "features": {
+      "servers": "5 quốc gia bao gồm Seoul",
+      "unlimited": "Dữ liệu không giới hạn",
+      "devices": "5 thiết bị cùng lúc",
+      "trial": "Dùng thử miễn phí 7 ngày",
+      "streaming": "Streaming K-Content",
+      "cancel": "Hủy bất cứ lúc nào"
+    },
+    "total": "Tổng",
+    "vat": "Đã bao gồm VAT",
+    "note1": "🎁 Bắt đầu an tâm với dùng thử miễn phí 7 ngày",
+    "note2": "🔒 Thanh toán an toàn - Google Play / App Store"
+  },
+  "download": {
+    "title": "Bắt đầu ngay",
+    "subtitle": "Có sẵn trên iOS và Android",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadText": "Tải xuống",
+    "note": "※ Sắp ra mắt"
+  },
+  "footer": {
+    "company": "AirPass VPN",
+    "companyName": "Guardian Net Co., Ltd.",
+    "ceo": "Hyungju Kim",
+    "businessNumber": "106-86-80475",
+    "salesNumber": "2020-Seoul Yeongdeungpo-1814",
+    "address": "37, Gukjegeumyung-ro 2-gil, Yeongdeungpo-gu, Seoul",
+    "customerSupport": "Hỗ trợ khách hàng",
+    "email": "airpassvpn@gmail.com",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản dịch vụ",
+    "refund": "Chính sách hoàn tiền",
+    "faq": "Câu hỏi thường gặp",
+    "deleteAccount": "Xóa tài khoản",
+    "copyright": "© 2026 AirPass VPN by Guardian Net Co., Ltd. All rights reserved."
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp"
+  }
+}

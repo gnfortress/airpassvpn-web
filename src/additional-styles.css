@@ -1,0 +1,215 @@
+/* ===================================
+   App.css에 추가할 스타일
+   (기존 App.css 끝에 추가해주세요)
+   =================================== */
+
+/* ===================================
+   서버 섹션 - 원형 국기 스타일
+   =================================== */
+
+.server-flag-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  padding: 8px;
+}
+
+.server-card:hover .server-flag-circle {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.4);
+}
+
+/* 국기 이미지 스타일 */
+.flag-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background: white;
+}
+
+/* 이모지 스타일 (fallback) */
+.flag-emoji {
+  font-size: 4rem;
+  line-height: 1;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
+.server-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  text-align: center;
+  margin: 0;
+}
+
+/* 서버 카드 레이아웃 개선 */
+.server-card {
+  padding: 30px 20px;
+  transition: all 0.3s ease;
+}
+
+.server-card:hover {
+  transform: translateY(-3px);
+}
+
+/* 반응형 - 원형 국기 */
+@media (max-width: 768px) {
+  .server-flag-circle {
+    width: 100px;
+    height: 100px;
+  }
+
+  .flag-emoji {
+    font-size: 3.5rem;
+  }
+
+  .server-name {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .server-flag-circle {
+    width: 80px;
+    height: 80px;
+  }
+
+  .flag-emoji {
+    font-size: 2.8rem;
+  }
+
+  .server-name {
+    font-size: 0.95rem;
+  }
+}
+
+/* ===================================
+   Stats 섹션 - 숫자 표시 개선
+   =================================== */
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px 30px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 15px;
+  line-height: 1.2;
+  /* 숫자가 잘리지 않도록 */
+  word-break: keep-all;
+  white-space: nowrap;
+  overflow: visible;
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+/* Stats 그리드 레이아웃 */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 반응형 - Stats */
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .stat-card {
+    padding: 30px 20px;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  .stat-label {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .stat-card {
+    padding: 25px 20px;
+  }
+
+  .stat-number {
+    font-size: 1.8rem;
+  }
+
+  .stat-label {
+    font-size: 0.85rem;
+  }
+}
+
+/* ===================================
+   Header - 로고 링크 스타일 (크기 증가!)
+   =================================== */
+
+.header .logo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  text-decoration: none;
+}
+
+.header .logo:hover {
+  transform: scale(1.05);
+}
+
+.header .logo img {
+  height: 100px;  /* 40px → 60px로 증가! */
+  width: auto;
+}
+
+@media (max-width: 768px) {
+  .header .logo img {
+    height: 50px;  /* 35px → 50px로 증가! */
+  }
+}
+
+@media (max-width: 480px) {
+  .header .logo img {
+    height: 45px;  /* 추가: 모바일에서도 적당한 크기 유지 */
+  }
+}

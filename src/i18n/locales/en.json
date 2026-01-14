@@ -1,0 +1,201 @@
+{
+  "nav": {
+    "pricing": "Pricing",
+    "servers": "Servers",
+    "download": "Download",
+    "contact": "Contact",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title1": "From anywhere in the world",
+    "title2": "K-Content without limits",
+    "subtitle": "Enjoy Korean Netflix, Wavve, Tving, Coupang Play without buffering from overseas",
+    "feature1": "Direct Seoul server connection - 850Mbps ultra-fast",
+    "feature2": "Operated by cybersecurity experts, bank-level security",
+    "feature3": "One-touch connection - Start instantly without complex setup",
+    "supportedServices": "Supported Services",
+    "netflixKorea": "Netflix Korea",
+    "wavve": "Wavve",
+    "tving": "Tving",
+    "coupang": "Coupang Play",
+    "specialOffer": "Special Offer",
+    "promoText": "38% OFF + 3 months free",
+    "startNow": "Start Now",
+    "freeTrial": "7-Day Free Trial",
+    "guarantee": "✨ 7-day free trial included"
+  },
+  "features": {
+    "title": "Korea at your fingertips",
+    "subtitle": "Enjoy K-Drama and K-Entertainment anywhere",
+    "streaming": {
+      "title": "K-Content Streaming",
+      "desc": "Netflix Korea, Wavve, Tving, Coupang Play without restrictions"
+    },
+    "speed": {
+      "title": "850Mbps Ultra-Fast",
+      "desc": "Buffer-free HD streaming with WireGuard protocol"
+    },
+    "seoul": {
+      "title": "Direct Seoul Server",
+      "desc": "Access all Korean services with Korean IP"
+    },
+    "security": {
+      "title": "Enterprise Security",
+      "desc": "Bank-level security, operated by cybersecurity experts"
+    },
+    "noLogs": {
+      "title": "No-Log Policy",
+      "desc": "We never store or track your online activity"
+    },
+    "oneTouch": {
+      "title": "One-Touch Connect",
+      "desc": "Instant connection with just one tap"
+    },
+    "devices": {
+      "title": "5 Devices Simultaneously",
+      "desc": "Use on multiple devices including phones and tablets"
+    },
+    "global": {
+      "title": "5 Global Servers",
+      "desc": "Optimized servers in Seoul, Tokyo, Singapore, LA, London"
+    }
+  },
+  "whyAirPass": {
+    "title": "Why AirPass VPN?",
+    "subtitle": "The fastest and most secure way to access Korean content<br />for K-Content fans worldwide",
+    "kcontent": {
+      "title": "Stream K-Content Anywhere",
+      "desc": "Connect to our Seoul server from anywhere in the world and enjoy Netflix Korea, Wavve, Tving, and Coupang Play just like in Korea. Never miss the latest K-Drama releases."
+    },
+    "security": {
+      "title": "Operated by Cybersecurity Experts",
+      "desc": "AirPass VPN is directly operated by a cybersecurity company that conducts regular bank-level security audits. Enjoy peace of mind with enterprise-grade security."
+    },
+    "speed": {
+      "title": "Buffer-Free Streaming",
+      "desc": "We operate optimized servers in Seoul, Tokyo, Singapore, LA, and London. Enjoy HD videos without interruption with WireGuard protocol delivering speeds up to 850Mbps."
+    }
+  },
+  "security": {
+    "title": "Enterprise-Grade Security",
+    "subtitle": "VPN operated directly by cybersecurity experts",
+    "noLog": {
+      "title": "No-Log Policy",
+      "desc": "We never store or track your browsing history, traffic, or IP address"
+    },
+    "encryption": {
+      "title": "WireGuard Encryption",
+      "desc": "All your data is protected with ChaCha20 encryption and cutting-edge security protocols"
+    },
+    "audit": {
+      "title": "Bank-Level Security Audits",
+      "desc": "Operated by cybersecurity experts with regular security audits to maintain safety"
+    }
+  },
+  "servers": {
+    "title": "5 Optimized Server Locations",
+    "subtitle": "Seoul server for Korean content, global servers for worldwide content",
+    "recommended": "Recommended",
+    "seoul": {
+      "name": "Seoul",
+      "country": "South Korea",
+      "desc": "K-Content Streaming"
+    },
+    "tokyo": {
+      "name": "Tokyo",
+      "country": "Japan",
+      "desc": "Asia Optimized"
+    },
+    "singapore": {
+      "name": "Singapore",
+      "country": "Singapore",
+      "desc": "Southeast Asia Optimized"
+    },
+    "la": {
+      "name": "LA",
+      "country": "United States",
+      "desc": "North America Optimized"
+    },
+    "london": {
+      "name": "London",
+      "country": "United Kingdom",
+      "desc": "Europe Optimized"
+    }
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "The most affordable way to enjoy K-Content from abroad",
+    "monthly": {
+      "name": "1 Month",
+      "price": "$5.99",
+      "period": "/mo",
+      "button": "Start Monthly Plan",
+      "billing": "Billed monthly"
+    },
+    "sixMonths": {
+      "name": "6 Months",
+      "price": "$4.49",
+      "period": "/mo",
+      "badge": "25% OFF",
+      "extra": "🎁 +1 month free (7 months total)",
+      "originalPrice": "$35.94",
+      "totalPrice": "$26.94",
+      "savings": "Save $9",
+      "button": "Start 6-Month Plan",
+      "billing": "Billed every 6 months",
+      "perMonth": "$3.85/month"
+    },
+    "yearly": {
+      "name": "1 Year",
+      "price": "$3.69",
+      "period": "/mo",
+      "badge": "🏆 Best Value",
+      "extra": "🎉 +3 months free (15 months total)",
+      "originalPrice": "$71.88",
+      "totalPrice": "$44.28",
+      "savings": "Save $27",
+      "button": "Start Yearly Plan",
+      "billing": "Billed annually",
+      "perDay": "Just $0.10/day!"
+    },
+    "features": {
+      "servers": "5 server locations incl. Seoul",
+      "unlimited": "Unlimited data",
+      "devices": "5 simultaneous devices",
+      "trial": "7-day free trial",
+      "streaming": "K-Content streaming",
+      "cancel": "Cancel anytime"
+    },
+    "total": "Total",
+    "vat": "VAT included",
+    "note1": "🎁 Start worry-free with 7-day free trial",
+    "note2": "🔒 Secure payment - Google Play / App Store in-app purchase"
+  },
+  "download": {
+    "title": "Get Started Now",
+    "subtitle": "Available on iOS and Android",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadText": "Download",
+    "note": "※ Coming Soon"
+  },
+  "footer": {
+    "company": "AirPass VPN",
+    "companyName": "Guardian Net Co., Ltd.",
+    "ceo": "Hyungju Kim",
+    "businessNumber": "106-86-80475",
+    "salesNumber": "2020-Seoul Yeongdeungpo-1814",
+    "address": "37, Gukjegeumyung-ro 2-gil, Yeongdeungpo-gu, Seoul",
+    "customerSupport": "Customer Support",
+    "email": "airpassvpn@gmail.com",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "refund": "Refund Policy",
+    "faq": "FAQ",
+    "deleteAccount": "Delete Account",
+    "copyright": "© 2026 AirPass VPN by Guardian Net Co., Ltd. All rights reserved."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions"
+  }
+}

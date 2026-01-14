@@ -1,0 +1,275 @@
+/* FAQ 페이지 스타일 */
+.faq-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+  color: #fff;
+}
+
+/* 헤더 */
+.faq-header {
+  padding: 40px 0;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.faq-header .container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.back-link {
+  display: inline-block;
+  color: #94A3B8;
+  text-decoration: none;
+  margin-bottom: 20px;
+  transition: color 0.2s;
+}
+
+.back-link:hover {
+  color: #6366F1;
+}
+
+.faq-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.faq-header p {
+  color: #94A3B8;
+  font-size: 18px;
+}
+
+/* 컨텐츠 */
+.faq-content {
+  padding: 60px 0;
+}
+
+.faq-content .container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 카테고리 */
+.faq-category {
+  margin-bottom: 40px;
+}
+
+.category-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #6366F1;
+  display: inline-block;
+}
+
+/* FAQ 리스트 */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  background: rgba(30, 41, 59, 0.95);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.faq-item:hover {
+  border-color: rgba(99, 102, 241, 0.3);
+}
+
+.faq-item.open {
+  border-color: rgba(99, 102, 241, 0.5);
+  background: rgba(30, 41, 59, 1);
+}
+
+/* 질문 버튼 */
+.faq-question {
+  width: 100%;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(30, 41, 59, 1);
+  border: none;
+  color: #E2E8F0;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.faq-question:hover {
+  color: #818CF8;
+}
+
+.faq-item.open .faq-question {
+  color: #818CF8;
+}
+
+.faq-icon {
+  font-size: 24px;
+  font-weight: 300;
+  color: #6366F1;
+  flex-shrink: 0;
+  margin-left: 16px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(99, 102, 241, 0.1);
+}
+
+/* 답변 */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.faq-item.open .faq-answer {
+  max-height: 1000px;
+}
+
+.faq-answer p {
+  padding: 0 24px 24px;
+  color: #CBD5E1;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* 문의 섹션 */
+.faq-contact {
+  margin-top: 60px;
+  padding: 40px;
+  background: rgba(99, 102, 241, 0.1);
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.faq-contact h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.faq-contact p {
+  color: #94A3B8;
+  margin-bottom: 24px;
+}
+
+.contact-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.contact-buttons .btn {
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.contact-buttons .btn-primary {
+  background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+  color: #fff;
+  border: none;
+}
+
+.contact-buttons .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+}
+
+.contact-buttons .btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-buttons .btn-outline:hover {
+  border-color: #6366F1;
+  color: #818CF8;
+}
+
+/* 푸터 */
+.faq-footer {
+  padding: 30px 0;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.faq-footer p {
+  color: #64748B;
+  font-size: 14px;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .faq-header {
+    padding: 30px 0;
+  }
+
+  .faq-header h1 {
+    font-size: 28px;
+  }
+
+  .faq-header p {
+    font-size: 16px;
+  }
+
+  .faq-content {
+    padding: 40px 0;
+  }
+
+  .category-title {
+    font-size: 20px;
+  }
+
+  .faq-question {
+    padding: 16px 20px;
+    font-size: 15px;
+  }
+
+  .faq-answer p {
+    padding: 0 20px 20px;
+    font-size: 14px;
+  }
+
+  .faq-contact {
+    padding: 30px 20px;
+  }
+
+  .faq-contact h2 {
+    font-size: 20px;
+  }
+
+  .contact-buttons {
+    flex-direction: column;
+  }
+
+  .contact-buttons .btn {
+    width: 100%;
+  }
+}

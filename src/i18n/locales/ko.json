@@ -1,0 +1,201 @@
+{
+  "nav": {
+    "pricing": "요금제",
+    "servers": "서버",
+    "download": "다운로드",
+    "contact": "문의",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title1": "전 세계 어디서나",
+    "title2": "K-콘텐츠를 자유롭게",
+    "subtitle": "해외에서도 한국 Netflix, 웨이브, 티빙, 쿠팡플레이를 버퍼링 없이 즐기세요",
+    "feature1": "서울 서버 직접 연결 - 850Mbps급 초고속",
+    "feature2": "사이버보안 전문기업 운영, 금융권 수준 보안",
+    "feature3": "원터치 연결 - 복잡한 설정 없이 바로 시작",
+    "supportedServices": "지원 서비스",
+    "netflixKorea": "Netflix 한국",
+    "wavve": "웨이브",
+    "tving": "티빙",
+    "coupang": "쿠팡플레이",
+    "specialOffer": "특별 할인",
+    "promoText": "38% 할인 + 3개월 추가 혜택",
+    "startNow": "지금 시작하기",
+    "freeTrial": "7일 무료 체험",
+    "guarantee": "✨ 7일 무료 체험 제공"
+  },
+  "features": {
+    "title": "해외에서도 한국처럼",
+    "subtitle": "K-드라마, K-예능을 어디서나 자유롭게 즐기세요",
+    "streaming": {
+      "title": "K-콘텐츠 스트리밍",
+      "desc": "Netflix 한국, 웨이브, 티빙, 쿠팡플레이를 해외에서 제한 없이"
+    },
+    "speed": {
+      "title": "850Mbps급 초고속",
+      "desc": "WireGuard 프로토콜로 버퍼링 없는 HD 스트리밍"
+    },
+    "seoul": {
+      "title": "서울 서버 직접 연결",
+      "desc": "한국 IP로 모든 국내 서비스 이용 가능"
+    },
+    "security": {
+      "title": "엔터프라이즈급 보안",
+      "desc": "금융권 수준 보안점검, 사이버보안 전문기업 운영"
+    },
+    "noLogs": {
+      "title": "No-Log 정책",
+      "desc": "사용자의 온라인 활동을 저장하거나 추적하지 않음"
+    },
+    "oneTouch": {
+      "title": "원터치 연결",
+      "desc": "복잡한 설정 없이 버튼 하나로 즉시 연결"
+    },
+    "devices": {
+      "title": "5대 기기 동시 접속",
+      "desc": "스마트폰, 태블릿 등 여러 기기에서 동시 사용"
+    },
+    "global": {
+      "title": "5개국 글로벌 서버",
+      "desc": "서울, 도쿄, 싱가포르, LA, 런던 최적화 서버"
+    }
+  },
+  "whyAirPass": {
+    "title": "왜 AirPass VPN인가요?",
+    "subtitle": "태국, 베트남, 미국 등 해외 거주 한국인과 K-콘텐츠 팬을 위한<br />가장 빠르고 안전한 한국 서버 연결",
+    "kcontent": {
+      "title": "해외에서 K-콘텐츠",
+      "desc": "미국, 동남아 어디서든 한국 서버에 연결하면 Netflix 한국, 웨이브, 티빙, 쿠팡플레이를 한국에서처럼 시청할 수 있습니다. K-드라마 신작도 놓치지 마세요."
+    },
+    "security": {
+      "title": "사이버보안 전문기업 운영",
+      "desc": "AirPass VPN은 금융권 수준의 보안점검을 정기적으로 실시하는 사이버보안 전문기업이 직접 운영합니다. 엔터프라이즈급 보안으로 안심하고 사용하세요."
+    },
+    "speed": {
+      "title": "버퍼링 없는 스트리밍",
+      "desc": "서울, 도쿄, 싱가포르, LA, 런던에 최적화된 서버를 운영합니다. WireGuard 프로토콜 기반 850Mbps급 속도로 HD 영상도 끊김 없이 즐기세요."
+    }
+  },
+  "security": {
+    "title": "엔터프라이즈급 보안",
+    "subtitle": "사이버보안 전문기업이 직접 운영하는 VPN",
+    "noLog": {
+      "title": "No-Log 정책",
+      "desc": "사용자의 브라우징 기록, 트래픽, IP 주소를 저장하거나 추적하지 않습니다"
+    },
+    "encryption": {
+      "title": "WireGuard 암호화",
+      "desc": "ChaCha20 암호화와 최신 보안 프로토콜로 모든 데이터를 안전하게 보호합니다"
+    },
+    "audit": {
+      "title": "금융권 수준 보안점검",
+      "desc": "사이버보안 전문기업이 운영하며, 정기적인 보안점검으로 안전을 유지합니다"
+    }
+  },
+  "servers": {
+    "title": "5개국 최적화 서버",
+    "subtitle": "서울 서버로 한국 콘텐츠를, 해외 서버로 글로벌 콘텐츠를 즐기세요",
+    "recommended": "추천",
+    "seoul": {
+      "name": "서울",
+      "country": "대한민국",
+      "desc": "K-콘텐츠 스트리밍"
+    },
+    "tokyo": {
+      "name": "도쿄",
+      "country": "일본",
+      "desc": "아시아 최적화"
+    },
+    "singapore": {
+      "name": "싱가포르",
+      "country": "싱가포르",
+      "desc": "동남아 최적화"
+    },
+    "la": {
+      "name": "LA",
+      "country": "미국",
+      "desc": "북미 최적화"
+    },
+    "london": {
+      "name": "런던",
+      "country": "영국",
+      "desc": "유럽 최적화"
+    }
+  },
+  "pricing": {
+    "title": "요금제",
+    "subtitle": "해외에서 K-콘텐츠를 즐기는 가장 합리적인 방법",
+    "monthly": {
+      "name": "1개월",
+      "price": "₩7,900",
+      "period": "/월",
+      "button": "월간 플랜 시작",
+      "billing": "매월 자동 결제"
+    },
+    "sixMonths": {
+      "name": "6개월",
+      "price": "₩5,900",
+      "period": "/월",
+      "badge": "25% 할인",
+      "extra": "🎁 +1개월 무료 (총 7개월)",
+      "originalPrice": "₩47,400",
+      "totalPrice": "₩35,400",
+      "savings": "₩12,000 절약",
+      "button": "6개월 플랜 시작",
+      "billing": "6개월마다 자동 결제",
+      "perMonth": "월 환산 ₩5,057"
+    },
+    "yearly": {
+      "name": "1년",
+      "price": "₩4,900",
+      "period": "/월",
+      "badge": "🏆 베스트",
+      "extra": "🎉 +3개월 무료 (총 15개월)",
+      "originalPrice": "₩94,800",
+      "totalPrice": "₩58,800",
+      "savings": "₩36,000 절약",
+      "button": "1년 플랜 시작",
+      "billing": "12개월마다 자동 결제",
+      "perDay": "하루 약 130원!"
+    },
+    "features": {
+      "servers": "서울 포함 5개국 서버",
+      "unlimited": "무제한 데이터",
+      "devices": "5대 기기 동시 접속",
+      "trial": "7일 무료 체험",
+      "streaming": "K-콘텐츠 스트리밍",
+      "cancel": "언제든 해지 가능"
+    },
+    "total": "총",
+    "vat": "부가가치세(VAT) 포함",
+    "note1": "🎁 7일 무료 체험으로 부담 없이 시작하세요",
+    "note2": "🔒 안전한 결제 - Google Play / App Store 인앱 결제"
+  },
+  "download": {
+    "title": "지금 바로 시작하세요",
+    "subtitle": "iOS와 Android 모두 지원합니다",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadText": "다운로드",
+    "note": "※ 준비 중"
+  },
+  "footer": {
+    "company": "AirPass VPN",
+    "companyName": "(주)가디언넷",
+    "ceo": "김형주",
+    "businessNumber": "106-86-80475",
+    "salesNumber": "2020-서울영등포-1814",
+    "address": "서울시 영등포구 국제금융로2길 37",
+    "customerSupport": "고객지원",
+    "email": "airpassvpn@gmail.com",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "refund": "환불규정",
+    "faq": "FAQ",
+    "deleteAccount": "계정 삭제",
+    "copyright": "© 2026 AirPass VPN by Guardian Net Co., Ltd. All rights reserved."
+  },
+  "faq": {
+    "title": "자주 묻는 질문"
+  }
+}

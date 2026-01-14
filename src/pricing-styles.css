@@ -1,0 +1,189 @@
+/* ===================================
+   요금제 섹션 추가 스타일
+   App.css에 추가하거나 별도 파일로 사용
+   =================================== */
+
+/* 할인 및 추가 정보 */
+.plan-extra {
+  color: #667eea;
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 10px 0;
+  padding: 8px 12px;
+  background: rgba(102, 126, 234, 0.1);
+  border-radius: 8px;
+}
+
+/* 총 금액 영역 */
+.plan-total {
+  margin: 15px 0;
+  padding: 15px;
+  background: rgba(102, 126, 234, 0.05);
+  border-radius: 10px;
+  border-left: 3px solid #667eea;
+}
+
+.original-price {
+  color: #999;
+  font-size: 0.95rem;
+  margin: 0 0 5px 0;
+}
+
+.original-price del {
+  text-decoration: line-through;
+}
+
+.discounted-price {
+  color: #e2e8f0;
+  font-size: 1.3rem;
+  margin: 5px 0;
+  font-weight: 700;
+}
+
+.discounted-price strong {
+  color: #67e8f9;
+}
+
+.savings {
+  color: #27ae60;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 8px 0 0 0;
+}
+
+.total-price-simple {
+  color: #e2e8f0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* 결제 주기 */
+.plan-billing {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 10px 0;
+  line-height: 1.4;
+}
+
+/* 베이직 badge 스타일 */
+.badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.badge-highlight {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  box-shadow: 0 4px 15px rgba(245, 87, 108, 0.4);
+}
+
+/* 플랜 푸터 */
+.plan-footer {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.vat-notice {
+  color: #999;
+  font-size: 0.85rem;
+  margin: 0;
+  text-align: center;
+}
+
+/* 추가 안내 영역 */
+.pricing-note {
+  text-align: center;
+  margin-top: 50px;
+  padding: 30px;
+  background: rgba(45, 156, 219, 0.1);
+  border-radius: 15px;
+  border: 1px solid rgba(45, 156, 219, 0.2);
+}
+
+.pricing-note p {
+  color: #fff;
+  font-size: 1rem;
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+/* 카드 하이라이트 강화 */
+.pricing-card.highlight {
+  transform: scale(1.05);
+  box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);
+  border: 3px solid #667eea;
+  position: relative;
+}
+
+.pricing-card.highlight::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 22px;
+  z-index: -1;
+  opacity: 0.1;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .plan-extra {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+  }
+
+  .plan-total {
+    padding: 12px;
+  }
+
+  .discounted-price {
+    font-size: 1.1rem;
+  }
+
+  .pricing-card.highlight {
+    transform: scale(1);
+    margin-bottom: 30px;
+  }
+
+  .pricing-note {
+    padding: 20px;
+    margin-top: 30px;
+  }
+
+  .pricing-note p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .badge {
+    font-size: 0.75rem;
+    padding: 5px 10px;
+    top: 10px;
+    right: 10px;
+  }
+
+  .plan-extra {
+    font-size: 0.85rem;
+  }
+
+  .discounted-price {
+    font-size: 1rem;
+  }
+
+  .savings {
+    font-size: 0.85rem;
+  }
+}

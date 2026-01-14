@@ -1,0 +1,201 @@
+{
+  "nav": {
+    "pricing": "Harga",
+    "servers": "Server",
+    "download": "Unduh",
+    "contact": "Kontak",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title1": "Dari mana saja di dunia",
+    "title2": "K-Content tanpa batas",
+    "subtitle": "Tonton Netflix Korea, Wavve, Tving, Coupang Play tanpa buffering dari luar negeri",
+    "feature1": "Koneksi langsung server Seoul - Ultra cepat 850Mbps",
+    "feature2": "Dioperasikan oleh ahli keamanan siber, keamanan tingkat bank",
+    "feature3": "Koneksi satu sentuhan - Mulai langsung tanpa pengaturan rumit",
+    "supportedServices": "Layanan yang Didukung",
+    "netflixKorea": "Netflix Korea",
+    "wavve": "Wavve",
+    "tving": "Tving",
+    "coupang": "Coupang Play",
+    "specialOffer": "Penawaran Spesial",
+    "promoText": "Diskon 38% + Gratis 3 bulan",
+    "startNow": "Mulai Sekarang",
+    "freeTrial": "Uji Coba Gratis 7 Hari",
+    "guarantee": "✨ Termasuk uji coba gratis 7 hari"
+  },
+  "features": {
+    "title": "Korea di ujung jari Anda",
+    "subtitle": "Nikmati K-Drama dan K-Entertainment di mana saja",
+    "streaming": {
+      "title": "Streaming K-Content",
+      "desc": "Netflix Korea, Wavve, Tving, Coupang Play tanpa batasan"
+    },
+    "speed": {
+      "title": "Ultra Cepat 850Mbps",
+      "desc": "Streaming HD tanpa buffer dengan protokol WireGuard"
+    },
+    "seoul": {
+      "title": "Server Seoul Langsung",
+      "desc": "Akses semua layanan Korea dengan IP Korea"
+    },
+    "security": {
+      "title": "Keamanan Enterprise",
+      "desc": "Keamanan tingkat bank, dioperasikan oleh ahli keamanan siber"
+    },
+    "noLogs": {
+      "title": "Kebijakan No-Log",
+      "desc": "Kami tidak menyimpan atau melacak aktivitas online Anda"
+    },
+    "oneTouch": {
+      "title": "Koneksi Satu Sentuhan",
+      "desc": "Koneksi instan hanya dengan satu ketukan"
+    },
+    "devices": {
+      "title": "5 Perangkat Sekaligus",
+      "desc": "Gunakan di beberapa perangkat termasuk ponsel dan tablet"
+    },
+    "global": {
+      "title": "5 Server Global",
+      "desc": "Server teroptimasi di Seoul, Tokyo, Singapura, LA, London"
+    }
+  },
+  "whyAirPass": {
+    "title": "Mengapa AirPass VPN?",
+    "subtitle": "Cara tercepat dan teraman untuk mengakses K-Content<br />untuk penggemar K-Drama dan K-Pop di Indonesia",
+    "kcontent": {
+      "title": "Tonton K-Content dari Indonesia",
+      "desc": "Hubungkan ke server Seoul dari Indonesia dan tonton Netflix Korea, Wavve, Tving, Coupang Play seperti di Korea. Jangan lewatkan drama Korea terbaru."
+    },
+    "security": {
+      "title": "Dioperasikan oleh Ahli Keamanan Siber",
+      "desc": "AirPass VPN dioperasikan langsung oleh perusahaan keamanan siber yang melakukan audit keamanan tingkat bank secara berkala. Gunakan dengan tenang dengan keamanan tingkat enterprise."
+    },
+    "speed": {
+      "title": "Streaming Tanpa Buffer",
+      "desc": "Kami mengoperasikan server teroptimasi di Seoul, Tokyo, Singapura, LA, dan London. Nikmati video HD tanpa gangguan dengan WireGuard kecepatan hingga 850Mbps."
+    }
+  },
+  "security": {
+    "title": "Keamanan Tingkat Enterprise",
+    "subtitle": "VPN yang dioperasikan langsung oleh ahli keamanan siber",
+    "noLog": {
+      "title": "Kebijakan No-Log",
+      "desc": "Kami tidak menyimpan atau melacak riwayat browsing, traffic, atau alamat IP Anda"
+    },
+    "encryption": {
+      "title": "Enkripsi WireGuard",
+      "desc": "Semua data Anda dilindungi dengan enkripsi ChaCha20 dan protokol keamanan terkini"
+    },
+    "audit": {
+      "title": "Audit Keamanan Tingkat Bank",
+      "desc": "Dioperasikan oleh ahli keamanan siber dengan audit keamanan berkala untuk menjaga keamanan"
+    }
+  },
+  "servers": {
+    "title": "5 Lokasi Server Teroptimasi",
+    "subtitle": "Server Seoul untuk konten Korea, server global untuk konten dunia",
+    "recommended": "Rekomendasi",
+    "seoul": {
+      "name": "Seoul",
+      "country": "Korea Selatan",
+      "desc": "Streaming K-Content"
+    },
+    "tokyo": {
+      "name": "Tokyo",
+      "country": "Jepang",
+      "desc": "Teroptimasi Asia"
+    },
+    "singapore": {
+      "name": "Singapura",
+      "country": "Singapura",
+      "desc": "Teroptimasi Asia Tenggara"
+    },
+    "la": {
+      "name": "LA",
+      "country": "Amerika Serikat",
+      "desc": "Teroptimasi Amerika Utara"
+    },
+    "london": {
+      "name": "London",
+      "country": "Inggris",
+      "desc": "Teroptimasi Eropa"
+    }
+  },
+  "pricing": {
+    "title": "Harga",
+    "subtitle": "Cara paling hemat untuk menikmati K-Content dari luar negeri",
+    "monthly": {
+      "name": "1 Bulan",
+      "price": "Rp89.000",
+      "period": "/bulan",
+      "button": "Mulai Paket Bulanan",
+      "billing": "Ditagih bulanan"
+    },
+    "sixMonths": {
+      "name": "6 Bulan",
+      "price": "Rp69.000",
+      "period": "/bulan",
+      "badge": "Diskon 25%",
+      "extra": "🎁 +1 bulan gratis (total 7 bulan)",
+      "originalPrice": "Rp534.000",
+      "totalPrice": "Rp414.000",
+      "savings": "Hemat Rp120.000",
+      "button": "Mulai Paket 6 Bulan",
+      "billing": "Ditagih setiap 6 bulan",
+      "perMonth": "Rp59.000/bulan"
+    },
+    "yearly": {
+      "name": "1 Tahun",
+      "price": "Rp55.000",
+      "period": "/bulan",
+      "badge": "🏆 Terbaik",
+      "extra": "🎉 +3 bulan gratis (total 15 bulan)",
+      "originalPrice": "Rp1.068.000",
+      "totalPrice": "Rp660.000",
+      "savings": "Hemat Rp408.000",
+      "button": "Mulai Paket Tahunan",
+      "billing": "Ditagih tahunan",
+      "perDay": "Hanya Rp1.500/hari!"
+    },
+    "features": {
+      "servers": "5 negara termasuk Seoul",
+      "unlimited": "Data tak terbatas",
+      "devices": "5 perangkat sekaligus",
+      "trial": "Uji coba gratis 7 hari",
+      "streaming": "Streaming K-Content",
+      "cancel": "Batalkan kapan saja"
+    },
+    "total": "Total",
+    "vat": "Sudah termasuk PPN",
+    "note1": "🎁 Mulai tanpa khawatir dengan uji coba gratis 7 hari",
+    "note2": "🔒 Pembayaran aman - Google Play / App Store"
+  },
+  "download": {
+    "title": "Mulai Sekarang",
+    "subtitle": "Tersedia di iOS dan Android",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadText": "Unduh",
+    "note": "※ Segera Hadir"
+  },
+  "footer": {
+    "company": "AirPass VPN",
+    "companyName": "Guardian Net Co., Ltd.",
+    "ceo": "Hyungju Kim",
+    "businessNumber": "106-86-80475",
+    "salesNumber": "2020-Seoul Yeongdeungpo-1814",
+    "address": "37, Gukjegeumyung-ro 2-gil, Yeongdeungpo-gu, Seoul",
+    "customerSupport": "Dukungan Pelanggan",
+    "email": "airpassvpn@gmail.com",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan Layanan",
+    "refund": "Kebijakan Pengembalian",
+    "faq": "FAQ",
+    "deleteAccount": "Hapus Akun",
+    "copyright": "© 2026 AirPass VPN by Guardian Net Co., Ltd. All rights reserved."
+  },
+  "faq": {
+    "title": "Pertanyaan yang Sering Diajukan"
+  }
+}
